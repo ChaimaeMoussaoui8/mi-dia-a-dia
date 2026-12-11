@@ -8,4 +8,4 @@
 
 Ramas personales: Tarea1_Chaimae, Tarea1_Raul, Tarea2_Yadira, Tarea2_Raul.
 
-## Nuevo cambio
+## Nuevo diseño de interfaz de usuario
