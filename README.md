@@ -10,3 +10,4 @@ Ramas personales: Tarea1_Chaimae, Tarea1_Raul, Tarea2_Yadira, Tarea2_Raul.
 
 ## Nuevo diseño de interfaz de usuario
 Proyecto de la asignatura Planificación y Gestión de Proyectos Informáticos (UGR, 2026/2027).
+Incidencia KAN-4 revisada.
