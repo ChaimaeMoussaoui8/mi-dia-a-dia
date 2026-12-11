@@ -1,1 +1,2 @@
 Módulo de agenda
+Vista diaria de la agenda
